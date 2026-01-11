@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №8 - Таймери</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="live-clock">00:00:00</div>
+
+    <h1>Лабораторна робота №8: setInterval та setTimeout</h1>
+
+    <section class="task-card">
+        <h2>Завдання 2: Таймери зворотного відліку</h2>
+        <div class="timers-container">
+            <div class="timer-block" id="t1" data-start="00:00:10">
+                <div class="timer-display">00:00:10</div>
+                <button class="start">Старт</button>
+                <button class="stop">Стоп</button>
+                <button class="reset">Скидання</button>
+            </div>
+            <div class="timer-block" id="t2" data-start="00:01:30">
+                <div class="timer-display">00:01:30</div>
+                <button class="start">Старт</button>
+                <button class="stop">Стоп</button>
+                <button class="reset">Скидання</button>
+            </div>
+            <div class="timer-block" id="t3" data-start="01:00:00">
+                <div class="timer-display">01:00:00</div>
+                <button class="start">Старт</button>
+                <button class="stop">Стоп</button>
+                <button class="reset">Скидання</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 3: Автоматичне слайд-шоу</h2>
+        <div class="slideshow">
+            <img id="slideshow-img" src="https://picsum.photos/id/10/400/250" alt="Slide">
+        </div>
+    </section>
+
+    <div id="bouncing-area">
+        <div class="bouncing-box" style="background: red;"></div>
+        <div class="bouncing-box" style="background: blue;"></div>
+        <div class="bouncing-box" style="background: green;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

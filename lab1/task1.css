@@ -1,0 +1,46 @@
+body {
+    font-family: serif;
+    background: #f2f2f2;
+    padding: 40px;
+}
+
+section {
+    width: 600px;
+    margin: 0 auto;
+}
+
+section > input {
+    display: none;
+}
+
+section > label {
+    display: block;
+    background: #333;
+    color: white;
+    padding: 20px;
+    font-size: 26px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+section > label:hover {
+    background: #444;
+}
+
+section > div {
+    background: white;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+}
+
+section > div > p {
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+section > input:checked + label + div {
+    max-height: 200px;
+    padding: 20px;
+}

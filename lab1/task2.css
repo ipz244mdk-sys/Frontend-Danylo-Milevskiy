@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 40px;
+}
+
+form {
+    width: 400px;
+    background: #fff;
+    padding: 30px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 25px;
+    position: relative;
+    font-size: 16px;
+}
+
+label > input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+label > input:focus {
+    border-color: #0066ff;
+    box-shadow: 0 0 5px rgba(0,102,255,0.5);
+}
+
+label > input:invalid {
+    border-color: red;
+}
+
+label > input:valid {
+    border-color: green;
+}
+
+label > span {
+    display: none;
+    color: red;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+label > input:invalid + span {
+    display: block;
+}
+
+label > input:focus + span {
+    display: none;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0056cc;
+}
+
+h1::before {
+    content: "📝 ";
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 5 - Частина 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="task-card">
+        <h3>1. Додавання користувача</h3>
+        <table id="user-table" border="1">
+            <thead><tr><th>№</th><th>Ім'я</th><th>Прізвище</th></tr></thead>
+            <tbody><tr><td>1</td><td>Олександр</td><td>Коваль</td></tr></tbody>
+        </table>
+        <br>
+        <input type="text" id="name-in" placeholder="Ім'я">
+        <input type="text" id="surname-in" placeholder="Прізвище">
+        <button id="add-user-btn">Додати рядок</button>
+    </section>
+
+    <section class="task-card">
+        <h3>2. Квадратики з 0 та 1</h3>
+        <textarea id="bin-text" rows="3">10101100</textarea><br>
+        <button id="draw-bin-btn">Сформувати</button>
+        <div id="bin-output" class="flex-box"></div>
+    </section>
+
+    <section class="task-card">
+        <h3>3. Градієнтна палітра</h3>
+        <div class="pal" id="grad-pal">
+            <div class="swatch" style="background:red" data-c="red"></div>
+            <div class="swatch" style="background:blue" data-c="blue"></div>
+            <div class="swatch" style="background:yellow" data-c="yellow"></div>
+        </div>
+        <div id="grad-box">Результат заливки</div>
+    </section>
+
+    <section class="task-card">
+        <h3>4. Видалення та Редагування</h3>
+        <div id="edit-area">
+            <div class="block">
+                <span class="txt">Початковий текст блоку.</span>
+                <button class="edit-b">Редагувати</button>
+                <button class="del-b">Видалити</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h3>5. Малювання клітинок</h3>
+        <div class="pal" id="paint-pal">
+            <div class="p-swatch" style="background:green" data-c="green"></div>
+            <div class="p-swatch" style="background:purple" data-c="purple"></div>
+        </div>
+        <div id="pixel-canvas"></div>
+    </section>
+
+    <section class="task-card">
+        <h3>6. Поворот карти (1.5с)</h3>
+        <div class="card" id="game-card">
+            <div class="card-inner">
+                <div class="card-front">BACK</div>
+                <div class="card-back">ACE</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h3>7. Повідомлення форуму</h3>
+        <div id="posts" style="border:1px solid #ccc; height:100px; overflow-y:scroll; margin-bottom:5px;"></div>
+        <input type="text" id="forum-input" placeholder="Текст...">
+        <button id="forum-send">Надіслати</button>
+    </section>
+
+    <section class="task-card">
+        <h3>8. Вибір книги (Зелений фон)</h3>
+        <ul id="books">
+            <li>Володар кілець</li>
+            <li>Гаррі Поттер</li>
+            <li>Темні початки</li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

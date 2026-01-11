@@ -1,0 +1,18 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; padding: 20px; }
+.task-card { background: white; padding: 20px; margin-bottom: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 600px; margin-left: auto; margin-right: auto; }
+.area { width: 100%; height: 250px; border: 2px dashed #bbb; position: relative; overflow: hidden; background: #fafafa; border-radius: 8px; }
+
+.draggable-box { width: 50px; height: 50px; position: absolute; cursor: grab; border-radius: 4px; }
+.draggable-box:active { cursor: grabbing; }
+
+.circle { position: absolute; border-radius: 50%; transition: outline 0.2s; }
+.circle.active { outline: 3px solid #2c3e50; outline-offset: 2px; z-index: 10; }
+
+#escape-btn { position: absolute; padding: 10px 20px; cursor: pointer; transition: 0.1s; left: 40%; top: 40%; }
+
+#selectable-list { list-style: none; padding: 0; }
+#selectable-list li { padding: 10px; border-bottom: 1px solid #eee; cursor: pointer; user-select: none; }
+#selectable-list li.selected { background: #3498db; color: white; }
+
+.slider-track { width: 100%; height: 12px; background: #dfe6e9; border-radius: 6px; position: relative; margin: 40px 0; }
+.slider-thumb { width: 24px; height: 24px; background: #2d3436; border-radius: 50%; position: absolute; top: -6px; cursor: pointer; left: 0; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }

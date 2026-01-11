@@ -1,0 +1,25 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+#paragraphs {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 10px 0;
+    padding: 5px;
+    border-bottom: 1px dashed #ccc;
+}
+
+p:last-child {
+    border-bottom: none;
+}

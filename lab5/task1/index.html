@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №5 - DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота №5: DOM та Події</h1>
+
+    <section class="task-card">
+        <h2>Завдання 1: Вибір мов</h2>
+        <div class="lang-selection">
+            <label><input type="checkbox" class="lang-ch" value="ua"> Ukrainian</label><br>
+            <label><input type="checkbox" class="lang-ch" value="en"> English</label><br>
+            <label><input type="checkbox" class="lang-ch" value="sp"> Spanish</label>
+        </div>
+        <div id="lang-result" class="blue-result-box"></div>
+        <button id="btn-lang-ok">OK</button>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 1 & 2 (Старе): Робота з Чекбоксами</h2>
+        <div class="email-list">
+            <label><input type="checkbox" class="mail-ch" value="test1@ukr.net"> test1@ukr.net</label>
+            <label><input type="checkbox" class="mail-ch" value="work@gmail.com"> work@gmail.com</label>
+            <label><input type="checkbox" class="mail-ch" value="info@office.ua"> info@office.ua</label>
+        </div>
+        <div id="email-display" class="result-box">Вибрані адреси: </div>
+        <button id="show-checked">Вивести вибрані</button>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 3 & 4: Таблиця множення</h2>
+        <div class="math-container">
+            <p>Загальний рахунок: <span id="score">0</span></p>
+            <button id="btn-next">Наступне завдання</button>
+            <div id="question-text" class="question">Натисніть "Наступне", щоб почати</div>
+            
+            <div class="mode-box">
+                <p>Варіант 1 (Ввід): <input type="number" id="user-input"> <button id="btn-check">Перевірити</button></p>
+            </div>
+            
+            <div class="mode-box">
+                <p>Варіант 2 (Вибір):</p>
+                <div id="radio-options"></div>
+            </div>
+            <p id="math-feedback"></p>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 5: Галерея (Активні/Неактивні)</h2>
+        <div class="gallery">
+            <img src="https://picsum.photos/150/100?random=1" class="gallery-item">
+            <img src="https://picsum.photos/150/100?random=2" class="gallery-item">
+            <img src="https://picsum.photos/150/100?random=3" class="gallery-item">
+        </div>
+    </section>
+
+    <section class="task-card form-wrapper">
+        <h2>Завдання 6: Фокус на елементах</h2>
+        <div class="input-row">
+            <input type="text" placeholder="Прізвище">
+            <input type="text" placeholder="Ім'я">
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 7 & 8: Маніпуляції з об'єктами</h2>
+        <div class="transform-demo">
+            <div id="box-to-change">BOX</div>
+            <div id="img-to-scale-container">
+                <img id="img-target" src="https://picsum.photos/80/80?random=5">
+            </div>
+        </div>
+        <div class="controls">
+            <input type="range" id="size-range" min="50" max="150" value="100"> Розмір блока
+            <input type="range" id="rotate-range" min="0" max="360" value="0"> Поворот
+            <button id="btn-scale">Збільшити/Зменшити фото (х2)</button>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 9: Кошик товарів</h2>
+        <div class="products">
+            <div class="item">Ноутбук <button class="order-btn" data-product="Ноутбук">Замовити</button></div>
+            <div class="item">Мишка <button class="order-btn" data-product="Мишка">Замовити</button></div>
+        </div>
+        <div class="cart-info">У кошику: <span id="cart-count">0</span> од.</div>
+    </section>
+
+    <section class="task-card">
+        <h2>Завдання 10: Слайдер</h2>
+        <div class="slider">
+            <div class="slides" id="slides-track">
+                <img src="https://picsum.photos/400/200?random=10">
+                <img src="https://picsum.photos/400/200?random=11">
+                <img src="https://picsum.photos/400/200?random=12">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

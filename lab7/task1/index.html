@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №5 - Події</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота: Події миші та клавіатури</h1>
+
+    <section class="task-card">
+        <h2>1. Перетягування квадратиків (Drag)</h2>
+        <div id="drag-container" class="area">
+            <div class="draggable-box" style="background: #e74c3c; left: 10px; top: 10px;"></div>
+            <div class="draggable-box" style="background: #3498db; left: 80px; top: 10px;"></div>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>2. Кружечки (Tab / Стрілки)</h2>
+        <p><small>Натисніть Tab для вибору, стрілки для руху</small></p>
+        <div id="circles-area" class="area"></div>
+    </section>
+
+    <section class="task-card">
+        <h2>3. Утікаюча кнопка</h2>
+        <div id="escape-container" class="area">
+            <button id="escape-btn">Спіймай мене!</button>
+        </div>
+    </section>
+
+    <section class="task-card">
+        <h2>4. Виділення (Click / Ctrl+Click)</h2>
+        <ul id="selectable-list">
+            <li>Елемент списку 1</li>
+            <li>Елемент списку 2</li>
+            <li>Елемент списку 3</li>
+            <li>Елемент списку 4</li>
+        </ul>
+    </section>
+
+    <section class="task-card">
+        <h2>5. Слайдер</h2>
+        <div id="slider-root" class="slider-track">
+            <div id="slider-thumb" class="slider-thumb"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

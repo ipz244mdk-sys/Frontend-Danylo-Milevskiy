@@ -1,0 +1,31 @@
+body { font-family: 'Segoe UI', sans-serif; background: #eaeff2; padding: 20px; color: #333; }
+h1 { text-align: center; color: #2c3e50; }
+.task-card { background: #fff; padding: 20px; margin: 20px auto; max-width: 800px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+/* Завдання 1 (Синій блок) */
+.blue-result-box {
+    background-color: #3b82f6; 
+    color: white; 
+    padding: 5px 15px; 
+    width: fit-content; 
+    margin: 10px 0; 
+    display: none;
+    font-weight: bold;
+}
+.lang-selection { margin-bottom: 10px; }
+
+.result-box { background: #e3f2fd; padding: 10px; margin: 10px 0; border-left: 5px solid #2196f3; min-height: 20px; }
+
+.gallery { display: flex; gap: 10px; }
+.gallery-item { filter: grayscale(100%); opacity: 0.5; transition: 0.4s; cursor: pointer; border-radius: 5px; }
+.gallery-item.active { filter: grayscale(0%); opacity: 1; transform: scale(1.05); }
+
+.form-wrapper.highlight { background-color: #fff9c4; border: 2px solid #fbc02d; }
+
+#box-to-change { width: 100px; height: 100px; background: #ff7043; color: white; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; transition: 0.2s; }
+.transform-demo { display: flex; gap: 50px; align-items: center; }
+#img-target { transition: 0.4s; }
+
+.slider { width: 400px; height: 200px; overflow: hidden; border: 3px solid #333; margin: 10px 0; cursor: pointer; }
+.slides { display: flex; transition: transform 0.6s ease-in-out; }
+.slides img { width: 400px; height: 200px; }

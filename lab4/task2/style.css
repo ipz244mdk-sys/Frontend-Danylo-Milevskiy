@@ -1,0 +1,66 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.accordion-container {
+    width: 600px;
+    background-color: #1e4b82; 
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    padding: 15px 20px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+    transition: background 0.3s;
+}
+
+.accordion-header:hover {
+    background-color: #f9f9f9;
+}
+
+.accordion-header .icon {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.accordion-content {
+    max-height: 0; 
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    border-top: 0 solid #eee;
+}
+
+.accordion-content p {
+    padding: 15px 20px;
+    margin: 0;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.accordion-item.active .accordion-content {
+    max-height: 200px; 
+    border-top-width: 1px;
+}
+
+.accordion-item.active .accordion-header {
+    border-bottom: 1px solid #eee;
+}
